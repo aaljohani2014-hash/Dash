@@ -90,7 +90,7 @@
     </div>
     <div class="text-left">
       <div class="text-xs font-bold text-mc-teal">وزارة التجارة بمنطقة مكة المكرمة • الإدارة العامة  مكافحة التستر </div>
-      <div class="text-lg font-extrabold text-mc-navy">تقرير قياس الأداء والمقارنات السنوية (2026 – 2027م)</div>
+      <div class="text-lg font-extrabold text-mc-navy">تقرير قياس الأداء والمقارنات السنوية (2026م)</div>
     </div>
   </div>
 
@@ -149,7 +149,7 @@
       <!-- Meta bar -->
       <div class="mt-2.5 pt-2.5 border-t border-white/15 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-200">
         <div class="flex flex-wrap gap-4">
-          <span>📅 <strong>الفترة:</strong> <span id="metaPeriod">يناير – ديسمبر 2027م (مقارنة بـ 2026م)</span></span>
+          <span>📅 <strong>الفترة:</strong> <span id="metaPeriod">يناير – ديسمبر 2026م (بيانات معتمدة)</span></span>
           <span>🔄 <strong>آخر حفظ:</strong> <span id="metaUpdate">—</span></span>
           <span>💾 <strong>التخزين:</strong> <span class="text-mc-mint font-semibold">حفظ تلقائي محلي (مفعّل)</span></span>
         </div>
@@ -178,7 +178,7 @@
           <button onclick="switchTab('dashboard')" id="tab-dashboard" class="tab-btn tab-active px-4 py-2 rounded-lg text-sm font-bold border border-slate-300 transition">📊 لوحة المؤشرات</button>
           <button onclick="switchTab('exec')" id="tab-exec" class="tab-btn px-4 py-2 rounded-lg text-sm font-bold border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">📋 الملخص التنفيذي</button>
           <button onclick="switchTab('matrix')" id="tab-matrix" class="tab-btn px-4 py-2 rounded-lg text-sm font-bold border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">📋 المصفوفة التفصيلية</button>
-          <button onclick="switchTab('entry')" id="tab-entry" class="tab-btn px-4 py-2 rounded-lg text-sm font-bold border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">✏️ إدخال البيانات (2027)</button>
+          <button onclick="switchTab('entry')" id="tab-entry" class="tab-btn px-4 py-2 rounded-lg text-sm font-bold border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">✏️ إدخال البيانات (2026)</button>
           <button onclick="switchTab('settings')" id="tab-settings" class="tab-btn px-4 py-2 rounded-lg text-sm font-bold border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition">⚙️ إدارة الفريق والمستهدفات</button>
         </div>
 
@@ -289,11 +289,11 @@
           <div class="flex items-center justify-between mb-3">
             <div>
               <h2 class="text-base font-bold text-mc-navy">مقارنة أداء الموظفين</h2>
-              <p class="text-xs text-slate-500">مرتب تنازلياً حسب إجمالي 2027 (مقارنة بالأساس المعياري)</p>
+              <p class="text-xs text-slate-500">مرتب تنازلياً حسب إجمالي 2026 (الأساس المعياري)</p>
             </div>
             <div class="flex gap-3 text-xs">
               <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-mc-grey inline-block"></span>أساس 2026</span>
-              <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-mc-teal inline-block"></span>2027</span>
+              <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-mc-teal inline-block"></span>2026</span>
             </div>
           </div>
           <div class="h-[340px]"><canvas id="chartEmp"></canvas></div>
@@ -301,7 +301,7 @@
 
         <div class="mc-card p-5 lg:col-span-4 flex flex-col">
           <div>
-            <h2 class="text-base font-bold text-mc-navy">تكوين العمليات (2027)</h2>
+            <h2 class="text-base font-bold text-mc-navy">تكوين العمليات (2026)</h2>
             <p class="text-xs text-slate-500">إنجاز مباشر مقابل مشاركة داعمة</p>
           </div>
           <div class="h-[220px] my-2 flex items-center justify-center"><canvas id="chartComp"></canvas></div>
@@ -326,7 +326,7 @@
           <div class="h-[340px]"><canvas id="chartTasks"></canvas></div>
         </div>
         <div class="mc-card p-5 lg:col-span-5">
-          <h2 class="text-base font-bold text-mc-navy mb-1">المسار الشهري 2027</h2>
+          <h2 class="text-base font-bold text-mc-navy mb-1">المسار الشهري 2026</h2>
           <p class="text-xs text-slate-500 mb-3">تتبع الإنجاز والمشاركة شهرياً</p>
           <div class="h-[340px]"><canvas id="chartMonthly"></canvas></div>
         </div>
@@ -424,7 +424,7 @@
       <!-- Quick KPI strip inside exec tab for context -->
       <section class="grid grid-cols-2 lg:grid-cols-4 gap-3">
         <div class="mc-card p-3.5 text-center">
-          <div class="text-[10px] font-bold text-slate-500 mb-1">إجمالي 2027</div>
+          <div class="text-[10px] font-bold text-slate-500 mb-1">إجمالي 2026</div>
           <div class="text-xl font-extrabold text-mc-navy" id="execKpiTot">0</div>
           <div class="text-[11px] text-slate-500 mt-0.5">أساس 26: <span id="execKpiTotBase">0</span></div>
         </div>
@@ -455,7 +455,7 @@
             <p class="text-xs text-slate-300 mt-0.5">يعرض البيانات حسب نطاق الفترة المختار في المرشح العلوي</p>
           </div>
           <div class="flex gap-2">
-            <button onclick="renderMatrix('2027')" id="btnMat27" class="px-3.5 py-1.5 rounded text-xs font-bold bg-mc-mint text-mc-navy">بيانات 2027</button>
+            <button onclick="renderMatrix('2027')" id="btnMat27" class="px-3.5 py-1.5 rounded text-xs font-bold bg-mc-mint text-mc-navy">بيانات 2026</button>
             <button onclick="renderMatrix('2026')" id="btnMat26" class="px-3.5 py-1.5 rounded text-xs font-bold bg-white/15 hover:bg-white/25">مرجع 2026</button>
           </div>
         </div>
@@ -470,7 +470,7 @@
       <div class="mc-card p-5">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b border-slate-200">
           <div>
-            <h2 class="text-base font-bold text-mc-navy">إدخال وتحديث بيانات 2027</h2>
+            <h2 class="text-base font-bold text-mc-navy">إدخال وتحديث بيانات 2026</h2>
             <p class="text-xs text-slate-500 mt-0.5">يتم حفظ البيانات تلقائياً في متصفحك عند الضغط على زر الحفظ</p>
           </div>
           <div class="flex flex-wrap items-center gap-2.5">
@@ -484,7 +484,7 @@
                 <option value="all">جميع الموظفين (12)</option>
               </select>
             </div>
-            <button onclick="clearAllData()" data-role-action="clear_all" title="تصفير جميع الإدخالات لعامي 2026 و2027" class="bg-red-50 hover:bg-red-100 text-mc-red font-bold px-3 py-2 rounded-lg text-xs border border-red-200 transition">🗑️ تصفير جميع البيانات</button>
+            <button onclick="clearAllData()" data-role-action="clear_all" title="تصفير جميع الإدخالات لعام 2026" class="bg-red-50 hover:bg-red-100 text-mc-red font-bold px-3 py-2 rounded-lg text-xs border border-red-200 transition">🗑️ تصفير جميع البيانات</button>
             <button onclick="copyPrevMonth()" title="نسخ أرقام الشهر السابق لتسهيل التعديل" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold px-3 py-2 rounded-lg text-xs border border-slate-300 transition">📋 نسخ الشهر السابق</button>
             <button onclick="saveEntry()" class="bg-mc-teal hover:bg-mc-navy text-white font-bold px-4 py-2 rounded-lg text-xs transition shadow-sm">💾 حفظ وتحديث اللوحة</button>
           </div>
@@ -515,7 +515,7 @@
           <div id="targetGroupQuant" class="space-y-2.5">
             <div class="grid grid-cols-3 gap-2">
               <div class="col-span-2">
-                <label class="block text-xs font-bold text-slate-600 mb-1">المستهدف الكمي (2027م):</label>
+                <label class="block text-xs font-bold text-slate-600 mb-1">المستهدف الكمي (2026م):</label>
                 <input type="number" id="setTarget" min="1" step="1" oninput="updateTargetPreview()" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm font-bold text-mc-navy" />
               </div>
               <div>
@@ -636,7 +636,7 @@
         relMode: 'growth_2026',
         timeValue: 12,
         timeUnit: 'شهر',
-        deadline: '2027-12-31'
+        deadline: '2026-12-31'
       };
     }
 
@@ -861,7 +861,7 @@
     function clearAllData() {
       if (!requirePermission('clear_all', 'تصفير جميع البيانات')) return;
       askConfirm(
-        'هل أنت متأكد من تصفير البيانات ومسح جميع الإدخالات لعامي 2026 و2027؟ سيتم الاحتفاظ بأسماء الموظفين وأنواع الأعمال وإعدادات المستهدفات، ولا يمكن التراجع عن المسح إلا باستعادة نسخة احتياطية.',
+        'هل أنت متأكد من تصفير البيانات ومسح جميع الإدخالات لعام 2026؟ سيتم الاحتفاظ بأسماء الموظفين وأنواع الأعمال وإعدادات المستهدفات، ولا يمكن التراجع عن المسح إلا باستعادة نسخة احتياطية.',
         'تأكيد تصفير ومسح جميع البيانات',
         () => {
           const R = APP.tasks.length, C = APP.employees.length;
@@ -1200,7 +1200,7 @@
       MONTHS_AR.forEach((m, i) => {
         const opt = document.createElement('option');
         opt.value = i;
-        opt.textContent = m + ' 2027';
+        opt.textContent = m + ' 2026';
         periodSel.appendChild(opt);
       });
 
@@ -1226,7 +1226,7 @@
       MONTHS_AR.forEach((m, i) => {
         const opt = document.createElement('option');
         opt.value = i;
-        opt.textContent = m + ' 2027';
+        opt.textContent = m + ' 2026';
         entryMonth.appendChild(opt);
       });
       entryMonth.value = currentMonthVal;
@@ -1583,7 +1583,7 @@
       }
 
       // Paragraph 1: Overall
-      let p1 = `خلال النطاق المحدد (<strong>${escapeHtml(periodLabel)}</strong>) بلغ إجمالي حجم العمليات في 2027م <strong class="text-mc-navy">${m.totAll27.toLocaleString()}</strong> عملية، `;
+      let p1 = `خلال النطاق المحدد (<strong>${escapeHtml(periodLabel)}</strong>) بلغ إجمالي حجم العمليات في 2026م <strong class="text-mc-navy">${m.totAll27.toLocaleString()}</strong> عملية، `;
       if (m.totAll26 > 0) {
         const dir = totCh >= 0 ? 'بزيادة' : 'بانخفاض';
         p1 += `مقارنة بـ <strong>${m.totAll26.toLocaleString()}</strong> في أساس 2026م، أي ${dir} نسبته <strong class="${totCh >= 0 ? 'text-mc-teal' : 'text-mc-red'}">${fmtPct(totCh)}</strong> (${scopeNote}).`;
@@ -1611,13 +1611,13 @@
       let p4 = '';
       if (top3.length) {
         if (m.empCount === 1) {
-          p4 = `أداء الموظف المحدد في إجمالي 2027: <strong>${escapeHtml(top3[0].name)} (${top3[0].t27.toLocaleString()})</strong>.`;
+          p4 = `أداء الموظف المحدد في إجمالي 2026: <strong>${escapeHtml(top3[0].name)} (${top3[0].t27.toLocaleString()})</strong>.`;
           if (topGrower) {
             p4 += ` بمعدل تغير نسبي <strong class="${topGrower.ch >= 0 ? 'text-mc-teal' : 'text-mc-red'}">${fmtPct(topGrower.ch)}</strong> مقارنة بعام 2026م.`;
           }
         } else {
           const names = top3.map((e, i) => `${i + 1}) ${escapeHtml(e.name)} (${e.t27.toLocaleString()})`).join('، ');
-          p4 = `أبرز المساهمين في إجمالي 2027: <strong>${names}</strong>.`;
+          p4 = `أبرز المساهمين في إجمالي 2026: <strong>${names}</strong>.`;
           if (topGrower && topGrower.ch > 0) {
             p4 += ` وأعلى نمو نسبي سجّله <strong>${escapeHtml(topGrower.name)}</strong> بمعدل <strong class="text-mc-teal">${fmtPct(topGrower.ch)}</strong>.`;
           }
@@ -1756,7 +1756,7 @@
           labels: sorted.map(e => e.name),
           datasets: [
             { label: m.isMonthly ? 'متوسط 2026' : '2026', data: sorted.map(e => e.t26), backgroundColor: '#A5A7A7', borderRadius: 4 },
-            { label: '2027', data: sorted.map(e => e.t27), backgroundColor: '#00524D', borderRadius: 4 }
+            { label: '2026', data: sorted.map(e => e.t27), backgroundColor: '#00524D', borderRadius: 4 }
           ]
         },
         options: {
@@ -1784,7 +1784,7 @@
           labels: top.map(t => t.name.length > 28 ? t.name.slice(0, 28) + '…' : t.name),
           datasets: [
             { label: m.isMonthly ? 'متوسط 2026' : '2026', data: top.map(t => t.t26), backgroundColor: '#006D86', borderRadius: 4 },
-            { label: '2027', data: top.map(t => t.t27), backgroundColor: '#38A089', borderRadius: 4 }
+            { label: '2026', data: top.map(t => t.t27), backgroundColor: '#38A089', borderRadius: 4 }
           ]
         },
         options: {
@@ -2450,7 +2450,7 @@
         ['الشهر', 'الإنجاز المباشر 2027', 'المشاركة الداعمة 2027', 'الإجمالي الشهري'],
         ...m.monthlyTrend.map(x => [x.name, x.eng, x.shr, x.tot])
       ];
-      XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(monthRows), 'المسار الشهري 2027');
+      XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(monthRows), 'المسار الشهري 2026');
 
       const agg27 = getAgg2027();
       const matHeader = ['نوع العمل'];
@@ -2675,7 +2675,7 @@
         let lines = [];
         lines.push(`النطاق: ${periodLabel}`);
         lines.push('');
-        let l1 = `بلغ إجمالي حجم العمليات في 2027م ${m.totAll27.toLocaleString()} عملية`;
+        let l1 = `بلغ إجمالي حجم العمليات في 2026م ${m.totAll27.toLocaleString()} عملية`;
         if (m.totAll26 > 0) l1 += ` مقارنة بـ ${m.totAll26.toLocaleString()} في أساس 2026م (${fmtPct(totCh)}).`;
         lines.push(l1);
         lines.push(`الإنجاز المباشر: ${m.totEng27.toLocaleString()} (${engShare.toFixed(1)}%` + (m.totEng26 > 0 ? `، ${fmtPct(engCh)}` : '') + `) | المشاركات الداعمة: ${m.totShr27.toLocaleString()} (${shrShare.toFixed(1)}%` + (m.totShr26 > 0 ? `، ${fmtPct(shrCh)}` : '') + `).`);
